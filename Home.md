@@ -1,10 +1,10 @@
 Once you have everything set up as shown in the tutorial session in the lab, you perform the following steps:
 
-* Log on to the PR2 robot (user `demo`)
+* Log on to the PR2 robot (user `demo`). From the `common` PC, you can do this by typing `pr2`; from any other PC on the lab LAN, type `ssh demo@pr2a`.
   * Type `robot claim`
   * Open up `byobu`
   * Type `hydro`
-  * Type `roslaunch /etc/ros/hydro/robot.launch`
+  * Type `roslaunch /etc/ros/hydro/robot.launch`. Note: This is working now, as the `ROS_ENV_LOADER` environmental variable is now set properly.
   * Press `F2` for a new window
   * Type `hydro`
   * Type `moveit`
