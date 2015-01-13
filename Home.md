@@ -44,4 +44,5 @@ In the now open REPL, do this:
 * Type `longterm`, followed by `ENTER`
 * In the REPL, type `(roslisp-utils:startup-ros)`
 * In the REPL, type `(start)`
+* Now switch over to RViz and localize the robot (click `2D Pose Estimate` and point the robot into the assumed pose; after that, drive and turn it around a bit with the Joystick; remember: pairing, then holding L1 and driving with the analog sticks)
 * In the REPL, type `(longterm)`
