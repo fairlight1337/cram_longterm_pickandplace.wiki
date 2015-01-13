@@ -1,0 +1,41 @@
+Once you have everything set up as shown in the tutorial session in the lab, you perform the following steps:
+
+* Log on to the PR2 robot (user `demo`)
+  * Open up `byobu`
+  * Type `hydro`
+  * Type `roslaunch /etc/ros/hydro/robot.launch`
+  * Press `F2` for a new window
+  * Type `hydro`
+  * Type `moveit`
+  * Press `F2` for a new window
+  * Type `groovy`
+  * Type `kinect`
+  * Press `F2` for a new window
+  * Type `groovy`
+  * Type `roslaunch pr2_moveit_generated nav_pcontroller.launch`
+  * Press `F2` for a new window
+  * Type `groovy`
+  * Type `map`
+  * Press `F2` for a new window
+  * Type `groovy`
+  * Type `snap`
+
+* Log on to the `common` PC (user `common`); don't SSH into it, do it in person (due to difficulties with GL forwarding - VGL didn't work anymore somehow)
+  * Open a terminal
+  * Type `hydro_test`
+  * Type `rs`
+  * Open another terminal
+  * Type `hydro_test`
+  * Type `rviz`
+  * Open another terminal
+  * Type `hydro_plans`
+  * Type `repl`
+
+In the now open REPL, do this:
+* Type `,`
+* Type `ros-load-system`, followed by `ENTER` and `cram_longterm_pickandplace`
+* Type `,`
+* Type `!p`
+* Type `longterm`, followed by `ENTER`
+* In the REPL, type `(roslisp-utils:startup-ros)`
+* In the REPL, type `(start)`
