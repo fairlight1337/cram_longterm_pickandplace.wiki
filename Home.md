@@ -24,8 +24,7 @@ Once you have everything set up as shown in the tutorial session in the lab, you
 * Log on to the `common` PC (user `common`); don't SSH into it, do it in person (due to difficulties with GL forwarding - VGL didn't work anymore somehow)
   * Open a terminal
   * Type `hydro_test`
-  * Go into the directory `/home/common/catkin_ws_test/src/iai_robosherlock/iai_rs_demos/descriptors/analysis_engines/`
-  * Type `rs`
+  * Type `rs` (no need to switch the directory anymore, `rs` does that for you now)
   * Open another terminal
   * Type `hydro_test`
   * Type `rviz`
