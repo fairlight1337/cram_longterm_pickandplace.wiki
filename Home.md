@@ -44,3 +44,4 @@ In the now open REPL, do this:
 * Type `longterm`, followed by `ENTER`
 * In the REPL, type `(roslisp-utils:startup-ros)`
 * In the REPL, type `(start)`
+* In the REPL, type `(longterm)`
