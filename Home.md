@@ -31,6 +31,9 @@ Once you have everything set up as shown in the tutorial session in the lab, you
   * Type `rviz`
   * Open another terminal
   * Type `hydro_plans`
+  * Type `roslaunch pr2_description_lowred upload_pr2.launch`
+  * Open another terminal
+  * Type `hydro_plans`
   * Type `repl`
 
 In the now open REPL, do this:
