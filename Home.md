@@ -1,6 +1,7 @@
 Once you have everything set up as shown in the tutorial session in the lab, you perform the following steps:
 
 * Log on to the PR2 robot (user `demo`)
+  * Type `robot claim`
   * Open up `byobu`
   * Type `hydro`
   * Type `roslaunch /etc/ros/hydro/robot.launch`
